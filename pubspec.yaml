@@ -1,0 +1,19 @@
+name: snake_app
+description: Un juego de Snake moderno en Flutter.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  vibration: ^1.7.4 # solo si quieres vibrar (puedes quitarlo)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
